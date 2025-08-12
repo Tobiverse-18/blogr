@@ -1,0 +1,407 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    background-color: red;
+    max-height: 80vh;
+    height: 70vh;
+    border-bottom-left-radius: 80px;
+}
+
+.first{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.okay{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.first img {
+    margin-top: 20px;
+}
+
+.first .product{
+    margin-top: 20px;
+}
+
+.first ul{
+    list-style: none;
+}
+
+.first ul li{
+      display: inline;
+}
+
+.first ul li a{
+    text-decoration: none;
+    padding: 10px;
+    color: white;
+}
+
+.first .login a{
+    text-decoration: none;
+    padding: 10px;
+    color: white;
+}
+
+.first .login button{
+    border-radius: 20px;
+    border: 0;
+    width: 100px;
+    height: 30px;
+}
+
+.first .login button a{
+    color: black;
+}
+
+.modern{
+text-align: center;
+margin-top: 20px;
+}
+
+.modern h1{
+    color: white;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.modern h3{
+    color: rgb(231, 211, 211);
+    margin-top: 20px;
+    text-align: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: small;
+}
+
+.Start{
+    margin-top: 20px;
+    text-align: center;
+}
+
+.Start .one {
+    border: none solid;
+    border-radius: 20px;
+    width: 100px;
+    height: 30px;
+    border-style: none;
+    color:red;
+}
+
+.Start .Learn{
+    border: white 1px;
+    border-radius: 20px;
+    width: 100px;
+    height: 30px;
+    border-style:solid;
+    color:white;
+    background-color: red;
+}
+
+
+/* Designed for the future section */
+
+
+section {
+    margin-top: 90px;
+}
+
+section h1{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+}
+
+section h1{
+    font-size: 25px;
+}
+
+.intro{
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+}
+
+.intro img{
+    width: 500px;
+    height: 500px;
+}
+
+.intro .features{
+    margin-top: 80px;
+}
+
+.intro .Robust{
+    width: 100%; 
+}
+
+.intro .features h2{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+}
+
+.intro .p1{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: small;
+    margin-top: 15px;
+    width: 55%;
+}
+
+.intro h3{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    margin-top: 40px;
+}
+
+.intro .p2{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: small;
+    margin-top: 15px;
+    width: 55%;
+}
+
+
+/* State of the Art Infrastructure section */
+
+.section2{
+    background-color: rgb(141, 30, 30);
+    height: 300px;
+    border-bottom-left-radius: 80px;
+    border-top-right-radius: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+
+.section2 img{
+    width: 400px;
+    height: 400px;
+}
+
+.section2 .state{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: small;
+    color: white;
+     width: 50%;
+}
+
+.section2 .art{
+    font-size: 25px;
+}
+
+.section2 .state p{
+    margin-top: 20px;
+} 
+
+
+/* Free, open, simple section */
+
+.section0 {
+    margin-top: 90px;
+}
+
+.all0{
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+}
+
+.image0{
+    width: 550px;
+    height: 450px;
+    margin-left: 90px;
+}
+
+.intro0  .features0 h2{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+}
+
+.intro0 .p10{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: small;
+    margin-top: 15px;
+    width: 60%;
+}
+
+.intro0 h3{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    margin-top: 40px;
+}
+
+.intro0 .p20{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: small;
+    margin-top: 15px;
+    width: 60%;
+}
+
+
+/* list section */
+
+.section3{
+    background-color: rgb(141, 30, 30);
+    border-top-right-radius: 50px;
+}
+
+.section3 .product{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.section3 p{
+    color: white;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.section3 ul{
+    list-style: none;
+    margin-top: 10px;
+    
+}
+
+.lists{
+    justify-content: space-evenly;
+    display: flex;
+    gap: 200px;
+
+}
+
+.section3 ul li a{
+    text-decoration: none;
+    padding: 10px;
+    color: white;
+}
+
+.section3 ul li{
+    padding-bottom: 10px;
+}
+
+.section3 img{
+    margin-bottom: 50px;
+}
+
+/* mobile view */
+
+@media screen and (max-width:768px) {
+header .okay{
+    display: none;
+}
+
+.modern{
+    align-items: center;
+    text-align: center;
+    margin-top: 80px;
+}
+
+.modern h1{
+    font-weight:bold;
+    font-size: 30px;
+}
+
+/* Designed for the future section */
+
+.intro{
+    flex-direction: column-reverse;
+    text-align: center;
+}
+
+.intro img{
+    width: 400px;
+    height: 400px;
+    margin-top: 40px;
+}
+
+section .intro h2{
+    width: 70%;
+} 
+
+.intro .p1{
+    width: 70%;
+}
+
+.intro h3{
+    width: 70%;
+}
+
+.intro .p2{
+    width: 70%;
+}
+
+
+/* State of the Art Infrastructure section */
+
+.section2{
+    flex-direction:column;
+    height: 650px;
+    text-align: center;
+}
+
+.state .art{
+    width: 130%;
+    color: black;
+    font-weight: bold;
+}
+
+.state p{
+    width: 130%;
+    color: black;
+}
+
+/* Free, open, simple section  */
+
+.all0{
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+}
+
+.intro0 img{
+    width: 400px;
+    height: 400px;
+    margin-top: 40px;
+}
+
+section0 .intro0 h2{
+    width: 70%;
+} 
+
+.intro0 .p10{
+    width: 70%;
+}
+
+.intro0 h3{
+    width: 70%;
+}
+
+.intro0 .p20{
+    width: 70%;
+}
+
+/* list section  */
+
+.section3{
+    height: 1000px;
+}
+
+.product{
+    flex-direction: column;
+}
+
+.lists{
+    flex-direction: column;
+}
+
+
+}
+
+
+
